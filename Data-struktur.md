@@ -14,6 +14,7 @@ const newList =
    tilbage til forside funktion
    annuller funktion 
    gem funktion
+   light/dark mode
   ]
   
   [
